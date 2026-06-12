@@ -1,0 +1,2167 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Smash Burger",
+    "cuisine": "American",
+    "emoji": "🍔",
+    "tags": [
+      "savory",
+      "rich",
+      "hearty",
+      "handheld",
+      "meaty"
+    ],
+    "description": "Crispy-edged double patty, American cheese, pickles, soft potato bun."
+  },
+  {
+    "id": 2,
+    "name": "Bacon BBQ Burger",
+    "cuisine": "American",
+    "emoji": "🍔",
+    "tags": [
+      "smoky",
+      "rich",
+      "hearty",
+      "handheld",
+      "bold"
+    ],
+    "description": "Cheddar, candied bacon, crispy onions, and tangy BBQ sauce."
+  },
+  {
+    "id": 3,
+    "name": "Memphis BBQ Ribs",
+    "cuisine": "American",
+    "emoji": "🍖",
+    "tags": [
+      "smoky",
+      "savory",
+      "rich",
+      "slow-cooked",
+      "meaty"
+    ],
+    "description": "Dry-rubbed pork ribs smoked until they slide off the bone."
+  },
+  {
+    "id": 4,
+    "name": "Texas Brisket Plate",
+    "cuisine": "American",
+    "emoji": "🥩",
+    "tags": [
+      "smoky",
+      "savory",
+      "hearty",
+      "slow-cooked",
+      "meaty"
+    ],
+    "description": "Fourteen-hour brisket with a peppery bark and pink smoke ring."
+  },
+  {
+    "id": 5,
+    "name": "Buffalo Wings",
+    "cuisine": "American",
+    "emoji": "🍗",
+    "tags": [
+      "spicy",
+      "tangy",
+      "crispy",
+      "bold",
+      "handheld"
+    ],
+    "description": "Crackly fried wings tossed in buttery hot sauce, blue cheese on the side."
+  },
+  {
+    "id": 6,
+    "name": "Baked Mac & Cheese",
+    "cuisine": "American",
+    "emoji": "🧀",
+    "tags": [
+      "creamy",
+      "rich",
+      "comfort",
+      "hearty",
+      "vegetarian"
+    ],
+    "description": "Three-cheese sauce, elbow pasta, crunchy buttered breadcrumb top."
+  },
+  {
+    "id": 7,
+    "name": "Chicago Hot Dog",
+    "cuisine": "American",
+    "emoji": "🌭",
+    "tags": [
+      "savory",
+      "tangy",
+      "handheld",
+      "street-food",
+      "fast"
+    ],
+    "description": "All-beef dog dragged through the garden on a poppyseed bun."
+  },
+  {
+    "id": 8,
+    "name": "Philly Cheesesteak",
+    "cuisine": "American",
+    "emoji": "🥪",
+    "tags": [
+      "savory",
+      "rich",
+      "hearty",
+      "handheld",
+      "meaty"
+    ],
+    "description": "Griddled ribeye and melty cheese piled into a hoagie roll."
+  },
+  {
+    "id": 9,
+    "name": "Maine Lobster Roll",
+    "cuisine": "American",
+    "emoji": "🦞",
+    "tags": [
+      "fresh",
+      "rich",
+      "seafood",
+      "handheld",
+      "delicate"
+    ],
+    "description": "Cold lobster, lemon mayo, and a butter-toasted split-top bun."
+  },
+  {
+    "id": 10,
+    "name": "Nashville Hot Chicken",
+    "cuisine": "American",
+    "emoji": "🍗",
+    "tags": [
+      "spicy",
+      "crispy",
+      "bold",
+      "hearty",
+      "handheld"
+    ],
+    "description": "Cayenne-lacquered fried chicken on white bread with pickles."
+  },
+  {
+    "id": 11,
+    "name": "Buttermilk Pancakes",
+    "cuisine": "American",
+    "emoji": "🥞",
+    "tags": [
+      "sweet",
+      "comfort",
+      "creamy",
+      "vegetarian"
+    ],
+    "description": "Towering short stack soaked in butter and warm maple syrup."
+  },
+  {
+    "id": 12,
+    "name": "Avocado Toast",
+    "cuisine": "American",
+    "emoji": "🥑",
+    "tags": [
+      "fresh",
+      "light",
+      "vegetarian",
+      "vegan",
+      "bread"
+    ],
+    "description": "Smashed avocado, chili flakes, and lemon on charred sourdough."
+  },
+  {
+    "id": 13,
+    "name": "New England Clam Chowder",
+    "cuisine": "American",
+    "emoji": "🍲",
+    "tags": [
+      "creamy",
+      "rich",
+      "comfort",
+      "seafood",
+      "brothy"
+    ],
+    "description": "Silky cream chowder loaded with clams and tender potatoes."
+  },
+  {
+    "id": 14,
+    "name": "Grilled Cheese & Tomato Soup",
+    "cuisine": "American",
+    "emoji": "🧀",
+    "tags": [
+      "creamy",
+      "comfort",
+      "rich",
+      "vegetarian",
+      "bread"
+    ],
+    "description": "Golden buttered grilled cheese with a cup of tomato soup."
+  },
+  {
+    "id": 15,
+    "name": "Loaded Cheese Fries",
+    "cuisine": "American",
+    "emoji": "🍟",
+    "tags": [
+      "savory",
+      "rich",
+      "comfort",
+      "hearty"
+    ],
+    "description": "Crispy fries smothered in cheese sauce, bacon, and scallion."
+  },
+  {
+    "id": 16,
+    "name": "Chargrilled Oysters",
+    "cuisine": "American",
+    "emoji": "🦪",
+    "tags": [
+      "savory",
+      "rich",
+      "smoky",
+      "seafood"
+    ],
+    "description": "Wood-fired oysters bubbling with garlic butter and parmesan."
+  },
+  {
+    "id": 17,
+    "name": "Low Country Crab Boil",
+    "cuisine": "American",
+    "emoji": "🦀",
+    "tags": [
+      "savory",
+      "spicy",
+      "bold",
+      "seafood",
+      "hearty"
+    ],
+    "description": "Old Bay crab, corn, and potatoes dumped in a glorious pile."
+  },
+  {
+    "id": 18,
+    "name": "Margherita Pizza",
+    "cuisine": "Italian",
+    "emoji": "🍕",
+    "tags": [
+      "savory",
+      "comfort",
+      "fresh",
+      "vegetarian",
+      "bread"
+    ],
+    "description": "Blistered Neapolitan crust, San Marzano, fresh mozzarella, basil."
+  },
+  {
+    "id": 19,
+    "name": "Pepperoni Pizza",
+    "cuisine": "Italian",
+    "emoji": "🍕",
+    "tags": [
+      "savory",
+      "rich",
+      "bold",
+      "comfort",
+      "meaty"
+    ],
+    "description": "Crispy cup-and-char pepperoni over bubbling mozzarella."
+  },
+  {
+    "id": 20,
+    "name": "Spaghetti Carbonara",
+    "cuisine": "Italian",
+    "emoji": "🍝",
+    "tags": [
+      "creamy",
+      "rich",
+      "savory",
+      "comfort",
+      "noodles"
+    ],
+    "description": "Egg-silk sauce, guanciale, pecorino, and cracked black pepper."
+  },
+  {
+    "id": 21,
+    "name": "Cacio e Pepe",
+    "cuisine": "Italian",
+    "emoji": "🍝",
+    "tags": [
+      "savory",
+      "rich",
+      "comfort",
+      "vegetarian",
+      "noodles"
+    ],
+    "description": "Silky pecorino and pepper clinging to fresh tonnarelli."
+  },
+  {
+    "id": 22,
+    "name": "Tagliatelle Bolognese",
+    "cuisine": "Italian",
+    "emoji": "🍝",
+    "tags": [
+      "savory",
+      "rich",
+      "hearty",
+      "slow-cooked",
+      "meaty"
+    ],
+    "description": "Slow-simmered meat ragù over ribbons of egg pasta."
+  },
+  {
+    "id": 23,
+    "name": "Lasagna al Forno",
+    "cuisine": "Italian",
+    "emoji": "🍝",
+    "tags": [
+      "rich",
+      "hearty",
+      "comfort",
+      "savory",
+      "meaty"
+    ],
+    "description": "Layered pasta, beef ragù, and béchamel baked bubbling gold."
+  },
+  {
+    "id": 24,
+    "name": "Wild Mushroom Risotto",
+    "cuisine": "Italian",
+    "emoji": "🍚",
+    "tags": [
+      "creamy",
+      "umami",
+      "rich",
+      "vegetarian",
+      "rice"
+    ],
+    "description": "Slow-stirred arborio with porcini, parmesan, and white wine."
+  },
+  {
+    "id": 25,
+    "name": "Osso Buco",
+    "cuisine": "Italian",
+    "emoji": "🍖",
+    "tags": [
+      "savory",
+      "rich",
+      "hearty",
+      "slow-cooked",
+      "meaty"
+    ],
+    "description": "Braised veal shank with gremolata, falling off the bone."
+  },
+  {
+    "id": 26,
+    "name": "Sicilian Arancini",
+    "cuisine": "Italian",
+    "emoji": "🍙",
+    "tags": [
+      "crispy",
+      "savory",
+      "rich",
+      "vegetarian",
+      "handheld"
+    ],
+    "description": "Golden fried risotto balls oozing molten mozzarella."
+  },
+  {
+    "id": 27,
+    "name": "Gnocchi al Pomodoro",
+    "cuisine": "Italian",
+    "emoji": "🍝",
+    "tags": [
+      "savory",
+      "comfort",
+      "fresh",
+      "vegetarian"
+    ],
+    "description": "Pillowy potato dumplings in a bright San Marzano sauce."
+  },
+  {
+    "id": 28,
+    "name": "Eggplant Parmigiana",
+    "cuisine": "Italian",
+    "emoji": "🍆",
+    "tags": [
+      "savory",
+      "rich",
+      "comfort",
+      "vegetarian"
+    ],
+    "description": "Crispy eggplant layered with marinara and melted mozzarella."
+  },
+  {
+    "id": 29,
+    "name": "Tiramisu",
+    "cuisine": "Italian",
+    "emoji": "🍰",
+    "tags": [
+      "sweet",
+      "creamy",
+      "rich",
+      "delicate"
+    ],
+    "description": "Espresso-soaked ladyfingers, mascarpone cream, cocoa dust."
+  },
+  {
+    "id": 30,
+    "name": "Tacos al Pastor",
+    "cuisine": "Mexican",
+    "emoji": "🌮",
+    "tags": [
+      "savory",
+      "spicy",
+      "street-food",
+      "handheld",
+      "meaty"
+    ],
+    "description": "Spit-roasted pork, charred pineapple, onion, cilantro on corn."
+  },
+  {
+    "id": 31,
+    "name": "Birria Tacos",
+    "cuisine": "Mexican",
+    "emoji": "🌮",
+    "tags": [
+      "rich",
+      "savory",
+      "bold",
+      "street-food",
+      "meaty"
+    ],
+    "description": "Crispy cheesy tacos with a cup of consommé for dunking."
+  },
+  {
+    "id": 32,
+    "name": "Carnitas Tacos",
+    "cuisine": "Mexican",
+    "emoji": "🌮",
+    "tags": [
+      "savory",
+      "rich",
+      "slow-cooked",
+      "handheld",
+      "meaty"
+    ],
+    "description": "Crispy braised pork with salsa verde, lime, and onion."
+  },
+  {
+    "id": 33,
+    "name": "Chicken Enchiladas",
+    "cuisine": "Mexican",
+    "emoji": "🌶️",
+    "tags": [
+      "savory",
+      "spicy",
+      "comfort",
+      "rich"
+    ],
+    "description": "Rolled tortillas smothered in red chile sauce and cheese."
+  },
+  {
+    "id": 34,
+    "name": "Pork Tamales",
+    "cuisine": "Mexican",
+    "emoji": "🫔",
+    "tags": [
+      "savory",
+      "comfort",
+      "slow-cooked"
+    ],
+    "description": "Steamed masa stuffed with chile-braised pork in a corn husk."
+  },
+  {
+    "id": 35,
+    "name": "Pozole Rojo",
+    "cuisine": "Mexican",
+    "emoji": "🍲",
+    "tags": [
+      "spicy",
+      "brothy",
+      "hearty",
+      "slow-cooked"
+    ],
+    "description": "Hominy and pork in a deep red chile broth with crisp toppings."
+  },
+  {
+    "id": 36,
+    "name": "Elote",
+    "cuisine": "Mexican",
+    "emoji": "🌽",
+    "tags": [
+      "savory",
+      "tangy",
+      "street-food",
+      "vegetarian",
+      "handheld"
+    ],
+    "description": "Grilled corn slathered in crema, cotija, chile, and lime."
+  },
+  {
+    "id": 37,
+    "name": "Carne Asada Burrito",
+    "cuisine": "Mexican",
+    "emoji": "🌯",
+    "tags": [
+      "savory",
+      "hearty",
+      "handheld",
+      "fast",
+      "meaty"
+    ],
+    "description": "Grilled steak, rice, beans, and guac in a flour tortilla."
+  },
+  {
+    "id": 38,
+    "name": "Baja Fish Tacos",
+    "cuisine": "Mexican",
+    "emoji": "🌮",
+    "tags": [
+      "fresh",
+      "crispy",
+      "seafood",
+      "handheld",
+      "tangy"
+    ],
+    "description": "Beer-battered fish, cabbage slaw, chipotle crema, lime."
+  },
+  {
+    "id": 39,
+    "name": "Loaded Nachos",
+    "cuisine": "Mexican",
+    "emoji": "🧀",
+    "tags": [
+      "savory",
+      "spicy",
+      "rich",
+      "comfort"
+    ],
+    "description": "Crispy chips under cheese, jalapeños, guac, and pico."
+  },
+  {
+    "id": 40,
+    "name": "Breakfast Burrito",
+    "cuisine": "Mexican",
+    "emoji": "🌯",
+    "tags": [
+      "savory",
+      "hearty",
+      "comfort",
+      "handheld"
+    ],
+    "description": "Eggs, cheese, potato, and chorizo wrapped up to go."
+  },
+  {
+    "id": 41,
+    "name": "Churros",
+    "cuisine": "Mexican",
+    "emoji": "🍩",
+    "tags": [
+      "sweet",
+      "crispy",
+      "street-food"
+    ],
+    "description": "Cinnamon-sugar fried dough with dark chocolate for dipping."
+  },
+  {
+    "id": 42,
+    "name": "Tonkotsu Ramen",
+    "cuisine": "Japanese",
+    "emoji": "🍜",
+    "tags": [
+      "rich",
+      "umami",
+      "brothy",
+      "comfort",
+      "noodles"
+    ],
+    "description": "Pork-bone broth, springy noodles, chashu, and a jammy egg."
+  },
+  {
+    "id": 43,
+    "name": "Shoyu Ramen",
+    "cuisine": "Japanese",
+    "emoji": "🍜",
+    "tags": [
+      "savory",
+      "umami",
+      "brothy",
+      "comfort",
+      "noodles"
+    ],
+    "description": "Clear soy-based broth, bamboo shoots, and tender noodles."
+  },
+  {
+    "id": 44,
+    "name": "Spicy Miso Ramen",
+    "cuisine": "Japanese",
+    "emoji": "🍜",
+    "tags": [
+      "spicy",
+      "umami",
+      "rich",
+      "bold",
+      "noodles"
+    ],
+    "description": "Fermented miso broth with a chili kick, corn, and scallion."
+  },
+  {
+    "id": 45,
+    "name": "Salmon Nigiri",
+    "cuisine": "Japanese",
+    "emoji": "🍣",
+    "tags": [
+      "fresh",
+      "umami",
+      "delicate",
+      "seafood",
+      "rice"
+    ],
+    "description": "Buttery salmon draped over warm hand-pressed rice."
+  },
+  {
+    "id": 46,
+    "name": "Spicy Tuna Roll",
+    "cuisine": "Japanese",
+    "emoji": "🍣",
+    "tags": [
+      "spicy",
+      "fresh",
+      "umami",
+      "seafood",
+      "rice"
+    ],
+    "description": "Tuna, sriracha mayo, crisp cucumber, and sesame."
+  },
+  {
+    "id": 47,
+    "name": "Chirashi Bowl",
+    "cuisine": "Japanese",
+    "emoji": "🍣",
+    "tags": [
+      "fresh",
+      "umami",
+      "delicate",
+      "seafood",
+      "bowl"
+    ],
+    "description": "A garden of sashimi scattered over vinegared sushi rice."
+  },
+  {
+    "id": 48,
+    "name": "Chicken Katsu",
+    "cuisine": "Japanese",
+    "emoji": "🍗",
+    "tags": [
+      "crispy",
+      "savory",
+      "comfort",
+      "hearty"
+    ],
+    "description": "Panko-fried cutlet sliced over cabbage with tonkatsu sauce."
+  },
+  {
+    "id": 49,
+    "name": "Gyudon Beef Bowl",
+    "cuisine": "Japanese",
+    "emoji": "🍚",
+    "tags": [
+      "savory",
+      "umami",
+      "comfort",
+      "rice",
+      "meaty"
+    ],
+    "description": "Simmered beef and sweet onion over a steaming rice bowl."
+  },
+  {
+    "id": 50,
+    "name": "Chicken Yakitori",
+    "cuisine": "Japanese",
+    "emoji": "🍢",
+    "tags": [
+      "savory",
+      "smoky",
+      "umami",
+      "handheld"
+    ],
+    "description": "Charcoal-grilled skewers glazed in sweet-savory tare."
+  },
+  {
+    "id": 51,
+    "name": "Tempura Udon",
+    "cuisine": "Japanese",
+    "emoji": "🍜",
+    "tags": [
+      "savory",
+      "brothy",
+      "comfort",
+      "noodles"
+    ],
+    "description": "Thick chewy noodles in dashi with crispy shrimp tempura."
+  },
+  {
+    "id": 52,
+    "name": "Salmon Onigiri",
+    "cuisine": "Japanese",
+    "emoji": "🍙",
+    "tags": [
+      "savory",
+      "umami",
+      "light",
+      "handheld",
+      "rice"
+    ],
+    "description": "Pressed rice triangle with salmon, wrapped in crisp nori."
+  },
+  {
+    "id": 53,
+    "name": "Takoyaki",
+    "cuisine": "Japanese",
+    "emoji": "🐙",
+    "tags": [
+      "savory",
+      "umami",
+      "street-food",
+      "handheld"
+    ],
+    "description": "Molten octopus dough balls with bonito flakes and Kewpie."
+  },
+  {
+    "id": 54,
+    "name": "Katsu Curry",
+    "cuisine": "Japanese",
+    "emoji": "🍛",
+    "tags": [
+      "savory",
+      "rich",
+      "comfort",
+      "hearty",
+      "rice"
+    ],
+    "description": "Crispy cutlet over rice drowned in thick Japanese curry."
+  },
+  {
+    "id": 55,
+    "name": "Xiao Long Bao",
+    "cuisine": "Chinese",
+    "emoji": "🥟",
+    "tags": [
+      "umami",
+      "savory",
+      "delicate",
+      "brothy"
+    ],
+    "description": "Soup dumplings bursting with hot pork broth in every bite."
+  },
+  {
+    "id": 56,
+    "name": "Pork Potstickers",
+    "cuisine": "Chinese",
+    "emoji": "🥟",
+    "tags": [
+      "savory",
+      "crispy",
+      "umami",
+      "handheld"
+    ],
+    "description": "Pan-seared dumplings with a crackly bottom and juicy filling."
+  },
+  {
+    "id": 57,
+    "name": "Peking Duck",
+    "cuisine": "Chinese",
+    "emoji": "🦆",
+    "tags": [
+      "rich",
+      "savory",
+      "bold",
+      "slow-cooked",
+      "meaty"
+    ],
+    "description": "Lacquered crispy skin with scallion, hoisin, and thin pancakes."
+  },
+  {
+    "id": 58,
+    "name": "Mapo Tofu",
+    "cuisine": "Chinese",
+    "emoji": "🌶️",
+    "tags": [
+      "spicy",
+      "umami",
+      "bold",
+      "rich"
+    ],
+    "description": "Silken tofu and pork in numbing Sichuan chili oil."
+  },
+  {
+    "id": 59,
+    "name": "Kung Pao Chicken",
+    "cuisine": "Chinese",
+    "emoji": "🥡",
+    "tags": [
+      "spicy",
+      "savory",
+      "bold",
+      "umami",
+      "meaty"
+    ],
+    "description": "Wok-fired chicken with peanuts, dried chilies, and scallion."
+  },
+  {
+    "id": 60,
+    "name": "Char Siu Pork",
+    "cuisine": "Chinese",
+    "emoji": "🍖",
+    "tags": [
+      "sweet",
+      "savory",
+      "smoky",
+      "rich",
+      "meaty"
+    ],
+    "description": "Honey-glazed BBQ pork with sticky caramelized edges."
+  },
+  {
+    "id": 61,
+    "name": "Dan Dan Noodles",
+    "cuisine": "Chinese",
+    "emoji": "🍜",
+    "tags": [
+      "spicy",
+      "umami",
+      "bold",
+      "noodles"
+    ],
+    "description": "Chili-sesame sauce, minced pork, and scallion over noodles."
+  },
+  {
+    "id": 62,
+    "name": "Har Gow",
+    "cuisine": "Chinese",
+    "emoji": "🥟",
+    "tags": [
+      "delicate",
+      "umami",
+      "fresh",
+      "seafood"
+    ],
+    "description": "Translucent dumplings packed with plump whole shrimp."
+  },
+  {
+    "id": 63,
+    "name": "Beef Chow Fun",
+    "cuisine": "Chinese",
+    "emoji": "🍜",
+    "tags": [
+      "savory",
+      "umami",
+      "smoky",
+      "noodles",
+      "meaty"
+    ],
+    "description": "Wide rice noodles, beef, bean sprouts, and smoky wok hei."
+  },
+  {
+    "id": 64,
+    "name": "Yangzhou Fried Rice",
+    "cuisine": "Chinese",
+    "emoji": "🍚",
+    "tags": [
+      "savory",
+      "umami",
+      "comfort",
+      "rice"
+    ],
+    "description": "Wok-tossed rice with shrimp, egg, char siu, and peas."
+  },
+  {
+    "id": 65,
+    "name": "Sichuan Hot Pot",
+    "cuisine": "Chinese",
+    "emoji": "🍲",
+    "tags": [
+      "spicy",
+      "bold",
+      "brothy",
+      "hearty"
+    ],
+    "description": "Bubbling mala broth for dunking meats and vegetables."
+  },
+  {
+    "id": 66,
+    "name": "Dolsot Bibimbap",
+    "cuisine": "Korean",
+    "emoji": "🍚",
+    "tags": [
+      "savory",
+      "fresh",
+      "umami",
+      "spicy",
+      "rice"
+    ],
+    "description": "Sizzling stone bowl of rice, vegetables, egg, and gochujang."
+  },
+  {
+    "id": 67,
+    "name": "Korean Fried Chicken",
+    "cuisine": "Korean",
+    "emoji": "🍗",
+    "tags": [
+      "crispy",
+      "spicy",
+      "bold",
+      "handheld"
+    ],
+    "description": "Double-fried and glazed in sticky sweet-heat gochujang."
+  },
+  {
+    "id": 68,
+    "name": "Beef Bulgogi",
+    "cuisine": "Korean",
+    "emoji": "🥩",
+    "tags": [
+      "savory",
+      "sweet",
+      "umami",
+      "meaty"
+    ],
+    "description": "Marinated thin beef grilled until caramelized and glossy."
+  },
+  {
+    "id": 69,
+    "name": "Tteokbokki",
+    "cuisine": "Korean",
+    "emoji": "🌶️",
+    "tags": [
+      "spicy",
+      "bold",
+      "street-food",
+      "comfort"
+    ],
+    "description": "Chewy rice cakes simmered in sweet-spicy gochujang sauce."
+  },
+  {
+    "id": 70,
+    "name": "Sundubu Jjigae",
+    "cuisine": "Korean",
+    "emoji": "🍲",
+    "tags": [
+      "spicy",
+      "brothy",
+      "hearty",
+      "comfort"
+    ],
+    "description": "Bubbling soft-tofu stew with seafood and a cracked egg."
+  },
+  {
+    "id": 71,
+    "name": "Japchae",
+    "cuisine": "Korean",
+    "emoji": "🍜",
+    "tags": [
+      "savory",
+      "umami",
+      "sweet",
+      "noodles",
+      "vegetarian"
+    ],
+    "description": "Glass noodles stir-fried with vegetables and sesame oil."
+  },
+  {
+    "id": 72,
+    "name": "Samgyeopsal",
+    "cuisine": "Korean",
+    "emoji": "🥓",
+    "tags": [
+      "savory",
+      "rich",
+      "smoky",
+      "meaty"
+    ],
+    "description": "Grilled pork belly wrapped in lettuce with ssamjang."
+  },
+  {
+    "id": 73,
+    "name": "Kimchi Jjigae",
+    "cuisine": "Korean",
+    "emoji": "🍲",
+    "tags": [
+      "spicy",
+      "umami",
+      "brothy",
+      "comfort"
+    ],
+    "description": "Tangy aged kimchi stew simmered with pork and tofu."
+  },
+  {
+    "id": 74,
+    "name": "LA Galbi",
+    "cuisine": "Korean",
+    "emoji": "🥩",
+    "tags": [
+      "savory",
+      "sweet",
+      "smoky",
+      "meaty"
+    ],
+    "description": "Marinated short ribs grilled over an open flame."
+  },
+  {
+    "id": 75,
+    "name": "Pad Thai",
+    "cuisine": "Thai",
+    "emoji": "🍤",
+    "tags": [
+      "savory",
+      "sweet",
+      "tangy",
+      "noodles"
+    ],
+    "description": "Tamarind-glazed rice noodles, shrimp, peanuts, and lime."
+  },
+  {
+    "id": 76,
+    "name": "Green Curry",
+    "cuisine": "Thai",
+    "emoji": "🍛",
+    "tags": [
+      "spicy",
+      "creamy",
+      "bold"
+    ],
+    "description": "Coconut green curry with chicken, basil, and eggplant."
+  },
+  {
+    "id": 77,
+    "name": "Massaman Curry",
+    "cuisine": "Thai",
+    "emoji": "🍛",
+    "tags": [
+      "rich",
+      "mild",
+      "sweet",
+      "slow-cooked"
+    ],
+    "description": "Peanut-laced coconut curry with tender beef and potato."
+  },
+  {
+    "id": 78,
+    "name": "Red Curry",
+    "cuisine": "Thai",
+    "emoji": "🍛",
+    "tags": [
+      "spicy",
+      "creamy",
+      "bold"
+    ],
+    "description": "Coconut red curry simmered with chicken and bamboo."
+  },
+  {
+    "id": 79,
+    "name": "Som Tum",
+    "cuisine": "Thai",
+    "emoji": "🥗",
+    "tags": [
+      "spicy",
+      "fresh",
+      "tangy",
+      "vegetarian"
+    ],
+    "description": "Pounded green papaya salad with lime, chili, and peanuts."
+  },
+  {
+    "id": 80,
+    "name": "Khao Man Gai",
+    "cuisine": "Thai",
+    "emoji": "🍚",
+    "tags": [
+      "mild",
+      "savory",
+      "comfort",
+      "rice"
+    ],
+    "description": "Poached chicken over fragrant rice with chili-ginger sauce."
+  },
+  {
+    "id": 81,
+    "name": "Tom Yum Goong",
+    "cuisine": "Thai",
+    "emoji": "🍲",
+    "tags": [
+      "spicy",
+      "tangy",
+      "brothy",
+      "seafood"
+    ],
+    "description": "Hot-and-sour shrimp soup with lemongrass and lime leaf."
+  },
+  {
+    "id": 82,
+    "name": "Drunken Noodles",
+    "cuisine": "Thai",
+    "emoji": "🍜",
+    "tags": [
+      "spicy",
+      "bold",
+      "savory",
+      "noodles"
+    ],
+    "description": "Wide noodles stir-fried with chili, holy basil, and garlic."
+  },
+  {
+    "id": 83,
+    "name": "Mango Sticky Rice",
+    "cuisine": "Thai",
+    "emoji": "🥭",
+    "tags": [
+      "sweet",
+      "creamy",
+      "fresh",
+      "rice",
+      "vegetarian"
+    ],
+    "description": "Coconut sticky rice with ripe golden mango slices."
+  },
+  {
+    "id": 84,
+    "name": "Butter Chicken",
+    "cuisine": "Indian",
+    "emoji": "🍛",
+    "tags": [
+      "creamy",
+      "rich",
+      "mild",
+      "comfort",
+      "meaty"
+    ],
+    "description": "Tandoori chicken in a velvety tomato-butter gravy."
+  },
+  {
+    "id": 85,
+    "name": "Chicken Biryani",
+    "cuisine": "Indian",
+    "emoji": "🍚",
+    "tags": [
+      "savory",
+      "bold",
+      "slow-cooked",
+      "rice",
+      "meaty"
+    ],
+    "description": "Fragrant saffron rice layered with spiced chicken."
+  },
+  {
+    "id": 86,
+    "name": "Masala Dosa",
+    "cuisine": "Indian",
+    "emoji": "🥞",
+    "tags": [
+      "crispy",
+      "savory",
+      "vegetarian",
+      "vegan"
+    ],
+    "description": "Crispy fermented crêpe wrapped around spiced potato."
+  },
+  {
+    "id": 87,
+    "name": "Samosa Chaat",
+    "cuisine": "Indian",
+    "emoji": "🥟",
+    "tags": [
+      "tangy",
+      "spicy",
+      "crispy",
+      "street-food",
+      "vegetarian"
+    ],
+    "description": "Crushed samosas with chickpeas, chutneys, and yogurt."
+  },
+  {
+    "id": 88,
+    "name": "Dal Makhani",
+    "cuisine": "Indian",
+    "emoji": "🍛",
+    "tags": [
+      "creamy",
+      "rich",
+      "comfort",
+      "vegetarian"
+    ],
+    "description": "Black lentils slow-simmered with butter and cream."
+  },
+  {
+    "id": 89,
+    "name": "Saag Paneer",
+    "cuisine": "Indian",
+    "emoji": "🧀",
+    "tags": [
+      "creamy",
+      "savory",
+      "comfort",
+      "vegetarian"
+    ],
+    "description": "Spiced creamed spinach with cubes of soft paneer."
+  },
+  {
+    "id": 90,
+    "name": "Pani Puri",
+    "cuisine": "Indian",
+    "emoji": "💧",
+    "tags": [
+      "tangy",
+      "spicy",
+      "fresh",
+      "street-food",
+      "vegetarian"
+    ],
+    "description": "Crisp shells filled with spiced water and chickpeas."
+  },
+  {
+    "id": 91,
+    "name": "Chicken Tikka Masala",
+    "cuisine": "Indian",
+    "emoji": "🍛",
+    "tags": [
+      "creamy",
+      "bold",
+      "savory",
+      "comfort",
+      "meaty"
+    ],
+    "description": "Charred chicken in a spiced, creamy tomato sauce."
+  },
+  {
+    "id": 92,
+    "name": "Chana Masala",
+    "cuisine": "Indian",
+    "emoji": "🍛",
+    "tags": [
+      "spicy",
+      "tangy",
+      "hearty",
+      "vegetarian",
+      "vegan"
+    ],
+    "description": "Chickpeas stewed in a bold onion-tomato masala."
+  },
+  {
+    "id": 93,
+    "name": "Tandoori Chicken",
+    "cuisine": "Indian",
+    "emoji": "🍗",
+    "tags": [
+      "spicy",
+      "smoky",
+      "bold",
+      "meaty"
+    ],
+    "description": "Yogurt-marinated chicken charred in a blazing clay oven."
+  },
+  {
+    "id": 94,
+    "name": "Vada Pav",
+    "cuisine": "Indian",
+    "emoji": "🍔",
+    "tags": [
+      "spicy",
+      "savory",
+      "street-food",
+      "handheld",
+      "vegetarian"
+    ],
+    "description": "Mumbai's spicy potato-fritter slider with garlic chutney."
+  },
+  {
+    "id": 95,
+    "name": "Greek Salad",
+    "cuisine": "Mediterranean",
+    "emoji": "🥗",
+    "tags": [
+      "fresh",
+      "tangy",
+      "light",
+      "vegetarian"
+    ],
+    "description": "Tomato, cucumber, feta, olives, oregano, and olive oil."
+  },
+  {
+    "id": 96,
+    "name": "Falafel Plate",
+    "cuisine": "Mediterranean",
+    "emoji": "🧆",
+    "tags": [
+      "crispy",
+      "savory",
+      "fresh",
+      "vegetarian",
+      "vegan"
+    ],
+    "description": "Crunchy chickpea fritters with hummus, tahini, and pita."
+  },
+  {
+    "id": 97,
+    "name": "Chicken Souvlaki",
+    "cuisine": "Mediterranean",
+    "emoji": "🍢",
+    "tags": [
+      "savory",
+      "smoky",
+      "fresh",
+      "handheld",
+      "meaty"
+    ],
+    "description": "Charred chicken skewers with tzatziki and warm pita."
+  },
+  {
+    "id": 98,
+    "name": "Hummus Bowl",
+    "cuisine": "Mediterranean",
+    "emoji": "🫓",
+    "tags": [
+      "creamy",
+      "fresh",
+      "light",
+      "vegetarian",
+      "vegan"
+    ],
+    "description": "Silky hummus pooled with olive oil, chickpeas, and pita."
+  },
+  {
+    "id": 99,
+    "name": "Spanakopita",
+    "cuisine": "Mediterranean",
+    "emoji": "🥧",
+    "tags": [
+      "savory",
+      "crispy",
+      "comfort",
+      "vegetarian"
+    ],
+    "description": "Flaky phyllo layered with spinach and salty feta."
+  },
+  {
+    "id": 100,
+    "name": "Lamb Gyro",
+    "cuisine": "Mediterranean",
+    "emoji": "🥙",
+    "tags": [
+      "savory",
+      "rich",
+      "street-food",
+      "handheld",
+      "meaty"
+    ],
+    "description": "Spit-roasted lamb, tomato, onion, and tzatziki in pita."
+  },
+  {
+    "id": 101,
+    "name": "Tabbouleh",
+    "cuisine": "Mediterranean",
+    "emoji": "🥗",
+    "tags": [
+      "fresh",
+      "tangy",
+      "light",
+      "vegetarian",
+      "vegan"
+    ],
+    "description": "Parsley, bulgur, mint, lemon, and diced tomato."
+  },
+  {
+    "id": 102,
+    "name": "Mediterranean Grain Bowl",
+    "cuisine": "Mediterranean",
+    "emoji": "🥗",
+    "tags": [
+      "fresh",
+      "light",
+      "vegetarian",
+      "vegan",
+      "bowl"
+    ],
+    "description": "Quinoa, roasted veg, chickpeas, and a tahini drizzle."
+  },
+  {
+    "id": 103,
+    "name": "Grilled Branzino",
+    "cuisine": "Mediterranean",
+    "emoji": "🐟",
+    "tags": [
+      "fresh",
+      "savory",
+      "light",
+      "seafood",
+      "plated"
+    ],
+    "description": "Whole grilled sea bass with lemon, olive oil, and herbs."
+  },
+  {
+    "id": 104,
+    "name": "Chicken Shawarma",
+    "cuisine": "Middle Eastern",
+    "emoji": "🌯",
+    "tags": [
+      "savory",
+      "smoky",
+      "street-food",
+      "handheld",
+      "meaty"
+    ],
+    "description": "Spit-roasted chicken, garlic toum, pickles, and warm pita."
+  },
+  {
+    "id": 105,
+    "name": "Beef Kofta Kebab",
+    "cuisine": "Middle Eastern",
+    "emoji": "🍢",
+    "tags": [
+      "savory",
+      "smoky",
+      "bold",
+      "meaty"
+    ],
+    "description": "Char-grilled spiced beef skewers with sumac onion."
+  },
+  {
+    "id": 106,
+    "name": "Shakshuka",
+    "cuisine": "Middle Eastern",
+    "emoji": "🍳",
+    "tags": [
+      "savory",
+      "spicy",
+      "comfort",
+      "vegetarian"
+    ],
+    "description": "Eggs poached in a spiced tomato-and-pepper sauce."
+  },
+  {
+    "id": 107,
+    "name": "Manakish Za'atar",
+    "cuisine": "Middle Eastern",
+    "emoji": "🫓",
+    "tags": [
+      "savory",
+      "fresh",
+      "vegetarian",
+      "bread"
+    ],
+    "description": "Flatbread baked with za'atar, sesame, and olive oil."
+  },
+  {
+    "id": 108,
+    "name": "Mujadara",
+    "cuisine": "Middle Eastern",
+    "emoji": "🍚",
+    "tags": [
+      "savory",
+      "comfort",
+      "hearty",
+      "vegetarian",
+      "vegan"
+    ],
+    "description": "Lentils and rice crowned with crispy fried onions."
+  },
+  {
+    "id": 109,
+    "name": "Baba Ganoush",
+    "cuisine": "Middle Eastern",
+    "emoji": "🍆",
+    "tags": [
+      "smoky",
+      "creamy",
+      "fresh",
+      "vegetarian",
+      "vegan"
+    ],
+    "description": "Charred eggplant whipped with tahini and lemon."
+  },
+  {
+    "id": 110,
+    "name": "Lamb Kebab Plate",
+    "cuisine": "Middle Eastern",
+    "emoji": "🥙",
+    "tags": [
+      "savory",
+      "smoky",
+      "hearty",
+      "meaty"
+    ],
+    "description": "Grilled lamb skewers with rice, salad, and garlic sauce."
+  },
+  {
+    "id": 111,
+    "name": "Fattoush",
+    "cuisine": "Middle Eastern",
+    "emoji": "🥗",
+    "tags": [
+      "fresh",
+      "tangy",
+      "light",
+      "vegetarian",
+      "vegan"
+    ],
+    "description": "Crisp greens, sumac, and toasted pita shards."
+  },
+  {
+    "id": 112,
+    "name": "Beef Pho",
+    "cuisine": "Vietnamese",
+    "emoji": "🍜",
+    "tags": [
+      "savory",
+      "umami",
+      "brothy",
+      "comfort",
+      "noodles"
+    ],
+    "description": "Star-anise broth, rice noodles, thin beef, and herbs."
+  },
+  {
+    "id": 113,
+    "name": "Chicken Pho",
+    "cuisine": "Vietnamese",
+    "emoji": "🍜",
+    "tags": [
+      "savory",
+      "brothy",
+      "light",
+      "comfort",
+      "noodles"
+    ],
+    "description": "Clear ginger broth with poached chicken and noodles."
+  },
+  {
+    "id": 114,
+    "name": "Banh Mi",
+    "cuisine": "Vietnamese",
+    "emoji": "🥖",
+    "tags": [
+      "savory",
+      "tangy",
+      "fresh",
+      "handheld",
+      "street-food"
+    ],
+    "description": "Crackly baguette, pâté, pork, pickled veg, and cilantro."
+  },
+  {
+    "id": 115,
+    "name": "Bun Bo Hue",
+    "cuisine": "Vietnamese",
+    "emoji": "🍲",
+    "tags": [
+      "spicy",
+      "bold",
+      "brothy",
+      "noodles"
+    ],
+    "description": "Lemongrass-chili broth with thick round noodles and beef."
+  },
+  {
+    "id": 116,
+    "name": "Com Tam",
+    "cuisine": "Vietnamese",
+    "emoji": "🍚",
+    "tags": [
+      "savory",
+      "smoky",
+      "comfort",
+      "rice",
+      "meaty"
+    ],
+    "description": "Broken rice with grilled pork chop and a fried egg."
+  },
+  {
+    "id": 117,
+    "name": "Banh Xeo",
+    "cuisine": "Vietnamese",
+    "emoji": "🥞",
+    "tags": [
+      "crispy",
+      "savory",
+      "fresh"
+    ],
+    "description": "Sizzling turmeric crêpe stuffed with shrimp and sprouts."
+  },
+  {
+    "id": 118,
+    "name": "Goi Cuon",
+    "cuisine": "Vietnamese",
+    "emoji": "🥗",
+    "tags": [
+      "fresh",
+      "light",
+      "delicate",
+      "seafood"
+    ],
+    "description": "Fresh spring rolls with shrimp, herbs, and peanut sauce."
+  },
+  {
+    "id": 119,
+    "name": "Ca Phe Trung",
+    "cuisine": "Vietnamese",
+    "emoji": "☕",
+    "tags": [
+      "sweet",
+      "creamy",
+      "rich"
+    ],
+    "description": "Vietnamese egg coffee whipped silky, sweet, and warm."
+  },
+  {
+    "id": 120,
+    "name": "Bun Cha",
+    "cuisine": "Vietnamese",
+    "emoji": "🍜",
+    "tags": [
+      "savory",
+      "smoky",
+      "fresh",
+      "noodles"
+    ],
+    "description": "Grilled pork patties over noodles with herbs and nuoc cham."
+  },
+  {
+    "id": 121,
+    "name": "Doro Wat",
+    "cuisine": "Ethiopian",
+    "emoji": "🍗",
+    "tags": [
+      "spicy",
+      "bold",
+      "rich",
+      "slow-cooked"
+    ],
+    "description": "Berbere chicken stew with a soft-boiled egg on injera."
+  },
+  {
+    "id": 122,
+    "name": "Kitfo",
+    "cuisine": "Ethiopian",
+    "emoji": "🥩",
+    "tags": [
+      "savory",
+      "rich",
+      "bold",
+      "meaty"
+    ],
+    "description": "Minced beef seasoned with spiced butter and mitmita."
+  },
+  {
+    "id": 123,
+    "name": "Beef Tibs",
+    "cuisine": "Ethiopian",
+    "emoji": "🍳",
+    "tags": [
+      "savory",
+      "smoky",
+      "spicy",
+      "meaty"
+    ],
+    "description": "Sautéed beef cubes with onion, rosemary, and chili."
+  },
+  {
+    "id": 124,
+    "name": "Misir Wat",
+    "cuisine": "Ethiopian",
+    "emoji": "🍲",
+    "tags": [
+      "spicy",
+      "hearty",
+      "comfort",
+      "vegetarian",
+      "vegan"
+    ],
+    "description": "Red lentils simmered in berbere, scooped with injera."
+  },
+  {
+    "id": 125,
+    "name": "Shiro",
+    "cuisine": "Ethiopian",
+    "emoji": "🥘",
+    "tags": [
+      "savory",
+      "creamy",
+      "comfort",
+      "vegetarian",
+      "vegan"
+    ],
+    "description": "Spiced chickpea-flour stew swiped up with spongy injera."
+  },
+  {
+    "id": 126,
+    "name": "Gomen",
+    "cuisine": "Ethiopian",
+    "emoji": "🥬",
+    "tags": [
+      "fresh",
+      "savory",
+      "light",
+      "vegetarian",
+      "vegan"
+    ],
+    "description": "Tender collard greens with garlic and ginger."
+  },
+  {
+    "id": 127,
+    "name": "Seafood Paella",
+    "cuisine": "Spanish",
+    "emoji": "🥘",
+    "tags": [
+      "savory",
+      "umami",
+      "seafood",
+      "rice"
+    ],
+    "description": "Saffron rice with shrimp, mussels, and crispy socarrat."
+  },
+  {
+    "id": 128,
+    "name": "Patatas Bravas",
+    "cuisine": "Spanish",
+    "emoji": "🥔",
+    "tags": [
+      "crispy",
+      "spicy",
+      "savory",
+      "vegetarian"
+    ],
+    "description": "Fried potatoes with smoky bravas sauce and garlic aioli."
+  },
+  {
+    "id": 129,
+    "name": "Gambas al Ajillo",
+    "cuisine": "Spanish",
+    "emoji": "🦐",
+    "tags": [
+      "savory",
+      "bold",
+      "seafood"
+    ],
+    "description": "Sizzling garlic shrimp in olive oil with a chili kick."
+  },
+  {
+    "id": 130,
+    "name": "Pan con Tomate",
+    "cuisine": "Spanish",
+    "emoji": "🍅",
+    "tags": [
+      "fresh",
+      "savory",
+      "vegetarian",
+      "vegan",
+      "bread"
+    ],
+    "description": "Grilled bread rubbed with ripe tomato and olive oil."
+  },
+  {
+    "id": 131,
+    "name": "Jamón Croquetas",
+    "cuisine": "Spanish",
+    "emoji": "🍤",
+    "tags": [
+      "creamy",
+      "crispy",
+      "savory",
+      "meaty"
+    ],
+    "description": "Crispy béchamel croquettes studded with cured ham."
+  },
+  {
+    "id": 132,
+    "name": "Tortilla Española",
+    "cuisine": "Spanish",
+    "emoji": "🍳",
+    "tags": [
+      "savory",
+      "comfort",
+      "hearty",
+      "vegetarian"
+    ],
+    "description": "Thick potato-and-egg omelet served in golden wedges."
+  },
+  {
+    "id": 133,
+    "name": "Gazpacho",
+    "cuisine": "Spanish",
+    "emoji": "🍅",
+    "tags": [
+      "fresh",
+      "tangy",
+      "light",
+      "vegetarian",
+      "vegan"
+    ],
+    "description": "Chilled blended tomato soup with cucumber and pepper."
+  },
+  {
+    "id": 134,
+    "name": "Churros con Chocolate",
+    "cuisine": "Spanish",
+    "emoji": "🍫",
+    "tags": [
+      "sweet",
+      "crispy",
+      "rich"
+    ],
+    "description": "Fried dough sticks for dunking in thick hot chocolate."
+  },
+  {
+    "id": 135,
+    "name": "Croque Monsieur",
+    "cuisine": "French",
+    "emoji": "🥪",
+    "tags": [
+      "rich",
+      "savory",
+      "comfort",
+      "handheld"
+    ],
+    "description": "Griddled ham sandwich under béchamel and bubbling gruyère."
+  },
+  {
+    "id": 136,
+    "name": "Steak Frites",
+    "cuisine": "French",
+    "emoji": "🥩",
+    "tags": [
+      "savory",
+      "rich",
+      "hearty",
+      "meaty"
+    ],
+    "description": "Seared steak with herb butter and a heap of golden fries."
+  },
+  {
+    "id": 137,
+    "name": "Bouillabaisse",
+    "cuisine": "French",
+    "emoji": "🍲",
+    "tags": [
+      "savory",
+      "brothy",
+      "seafood",
+      "slow-cooked"
+    ],
+    "description": "Provençal seafood stew with saffron and rouille toasts."
+  },
+  {
+    "id": 138,
+    "name": "Crêpes",
+    "cuisine": "French",
+    "emoji": "🥞",
+    "tags": [
+      "sweet",
+      "delicate",
+      "comfort"
+    ],
+    "description": "Lacy thin pancakes folded around butter and sugar."
+  },
+  {
+    "id": 139,
+    "name": "Cassoulet",
+    "cuisine": "French",
+    "emoji": "🍲",
+    "tags": [
+      "rich",
+      "hearty",
+      "comfort",
+      "slow-cooked",
+      "meaty"
+    ],
+    "description": "Slow-cooked white beans with duck confit and sausage."
+  },
+  {
+    "id": 140,
+    "name": "Coq au Vin",
+    "cuisine": "French",
+    "emoji": "🍗",
+    "tags": [
+      "savory",
+      "rich",
+      "slow-cooked",
+      "comfort",
+      "meaty"
+    ],
+    "description": "Chicken braised in red wine with mushrooms and bacon."
+  },
+  {
+    "id": 141,
+    "name": "French Onion Soup",
+    "cuisine": "French",
+    "emoji": "🧅",
+    "tags": [
+      "savory",
+      "rich",
+      "comfort",
+      "brothy"
+    ],
+    "description": "Caramelized onion broth under bubbling gruyère toast."
+  },
+  {
+    "id": 142,
+    "name": "Ratatouille",
+    "cuisine": "French",
+    "emoji": "🍆",
+    "tags": [
+      "fresh",
+      "savory",
+      "light",
+      "vegetarian",
+      "vegan"
+    ],
+    "description": "Slow-cooked Provençal vegetables in herbed tomato."
+  },
+  {
+    "id": 143,
+    "name": "Quiche Lorraine",
+    "cuisine": "French",
+    "emoji": "🥧",
+    "tags": [
+      "creamy",
+      "rich",
+      "savory",
+      "comfort"
+    ],
+    "description": "Buttery custard tart with smoky bacon and gruyère."
+  },
+  {
+    "id": 144,
+    "name": "Jerk Chicken",
+    "cuisine": "Caribbean",
+    "emoji": "🍗",
+    "tags": [
+      "spicy",
+      "smoky",
+      "bold",
+      "meaty"
+    ],
+    "description": "Scotch-bonnet-marinated chicken charred over pimento smoke."
+  },
+  {
+    "id": 145,
+    "name": "Oxtail Stew",
+    "cuisine": "Caribbean",
+    "emoji": "🍲",
+    "tags": [
+      "rich",
+      "savory",
+      "hearty",
+      "slow-cooked",
+      "meaty"
+    ],
+    "description": "Fall-apart oxtail braised with butter beans and spice."
+  },
+  {
+    "id": 146,
+    "name": "Curry Goat",
+    "cuisine": "Caribbean",
+    "emoji": "🍛",
+    "tags": [
+      "spicy",
+      "bold",
+      "hearty",
+      "slow-cooked",
+      "meaty"
+    ],
+    "description": "Tender goat slow-stewed in island curry spices."
+  },
+  {
+    "id": 147,
+    "name": "Trini Roti",
+    "cuisine": "Caribbean",
+    "emoji": "🫓",
+    "tags": [
+      "savory",
+      "comfort",
+      "handheld",
+      "vegetarian"
+    ],
+    "description": "Flaky flatbread wrapped around curried chickpeas and potato."
+  },
+  {
+    "id": 148,
+    "name": "Ackee and Saltfish",
+    "cuisine": "Caribbean",
+    "emoji": "🍳",
+    "tags": [
+      "savory",
+      "comfort",
+      "seafood"
+    ],
+    "description": "Jamaica's national dish of ackee with flaked salt cod."
+  },
+  {
+    "id": 149,
+    "name": "Trinidad Doubles",
+    "cuisine": "Caribbean",
+    "emoji": "🥪",
+    "tags": [
+      "spicy",
+      "tangy",
+      "street-food",
+      "handheld",
+      "vegetarian"
+    ],
+    "description": "Curried chickpeas tucked between two soft fried baras."
+  },
+  {
+    "id": 150,
+    "name": "Rice and Peas",
+    "cuisine": "Caribbean",
+    "emoji": "🍚",
+    "tags": [
+      "savory",
+      "comfort",
+      "rice",
+      "vegetarian"
+    ],
+    "description": "Coconut rice simmered with kidney beans and thyme."
+  },
+  {
+    "id": 151,
+    "name": "Ceviche",
+    "cuisine": "Peruvian",
+    "emoji": "🐟",
+    "tags": [
+      "fresh",
+      "tangy",
+      "light",
+      "seafood"
+    ],
+    "description": "Lime-cured fish with red onion, chili, and cilantro."
+  },
+  {
+    "id": 152,
+    "name": "Lomo Saltado",
+    "cuisine": "Peruvian",
+    "emoji": "🥩",
+    "tags": [
+      "savory",
+      "bold",
+      "smoky",
+      "meaty"
+    ],
+    "description": "Stir-fried beef with onion, tomato, and fries over rice."
+  },
+  {
+    "id": 153,
+    "name": "Aji de Gallina",
+    "cuisine": "Peruvian",
+    "emoji": "🍛",
+    "tags": [
+      "creamy",
+      "mild",
+      "comfort"
+    ],
+    "description": "Shredded chicken in a creamy golden ají-amarillo sauce."
+  },
+  {
+    "id": 154,
+    "name": "Anticuchos",
+    "cuisine": "Peruvian",
+    "emoji": "🍢",
+    "tags": [
+      "savory",
+      "smoky",
+      "bold",
+      "street-food",
+      "meaty"
+    ],
+    "description": "Char-grilled marinated beef-heart skewers off the grill."
+  },
+  {
+    "id": 155,
+    "name": "Causa Limeña",
+    "cuisine": "Peruvian",
+    "emoji": "🥔",
+    "tags": [
+      "fresh",
+      "tangy",
+      "light"
+    ],
+    "description": "Chilled whipped potato layered with chicken and avocado."
+  },
+  {
+    "id": 156,
+    "name": "Pollo a la Brasa",
+    "cuisine": "Peruvian",
+    "emoji": "🍗",
+    "tags": [
+      "savory",
+      "smoky",
+      "comfort",
+      "meaty"
+    ],
+    "description": "Peruvian rotisserie chicken with bright green ají sauce."
+  },
+  {
+    "id": 157,
+    "name": "Ahi Poke Bowl",
+    "cuisine": "Hawaiian",
+    "emoji": "🥢",
+    "tags": [
+      "fresh",
+      "umami",
+      "light",
+      "seafood",
+      "bowl"
+    ],
+    "description": "Soy-marinated tuna over rice with avocado and edamame."
+  },
+  {
+    "id": 158,
+    "name": "Spam Musubi",
+    "cuisine": "Hawaiian",
+    "emoji": "🍙",
+    "tags": [
+      "savory",
+      "umami",
+      "comfort",
+      "handheld",
+      "rice"
+    ],
+    "description": "Grilled Spam over a rice pillow wrapped in nori."
+  },
+  {
+    "id": 159,
+    "name": "Kalua Pork",
+    "cuisine": "Hawaiian",
+    "emoji": "🍖",
+    "tags": [
+      "smoky",
+      "savory",
+      "hearty",
+      "slow-cooked",
+      "meaty"
+    ],
+    "description": "Slow-roasted shredded pork with deep smoky flavor."
+  },
+  {
+    "id": 160,
+    "name": "Açaí Bowl",
+    "cuisine": "Brazilian",
+    "emoji": "🍇",
+    "tags": [
+      "fresh",
+      "sweet",
+      "light",
+      "vegan",
+      "bowl"
+    ],
+    "description": "Frozen açaí topped with banana, granola, and berries."
+  },
+  {
+    "id": 161,
+    "name": "Feijoada",
+    "cuisine": "Brazilian",
+    "emoji": "🍲",
+    "tags": [
+      "rich",
+      "hearty",
+      "savory",
+      "slow-cooked",
+      "meaty"
+    ],
+    "description": "Black bean stew slow-cooked with smoky cuts of pork."
+  }
+]
